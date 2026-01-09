@@ -1,0 +1,9 @@
+langchain
+langchain_openai
+langchain_community
+pypdf   
+tiktoken
+langchain-chroma
+pysqlite3-binary
+langchain-core
+langchain_text_splitters
